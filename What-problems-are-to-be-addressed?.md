@@ -4,7 +4,10 @@ A great advantage of SVG graphics is that they can be further processed. When in
 
 The implementation of the SVG standard itself also contains errors. If a Bezier curve is defined as a straight line, a colour gradient is also not displayed. The script therefore distinguishes between straight and other flows. A `<flow>` is normally represented as a Bezier curve `<path>` in the SVG File. Is it a straight one, a `<rect>` rectangle is generated. In the displayed grafic no difference is visible, only the generated source code of the SVG file differs.
 
-#Hints
+### Hints
+
 An automatic display of proportional percentages of the recorded values is not available. Different amounts can result in different stacks, so the total value to be calculated as 100% cannot be determined automatically. If percentages are to be displayed, the corresponding percentage values instead of the absolute values should be inserted into the XML file. The percent symbol is to be used as a unit attribute, for example in the root element: `<root unit="%">`.
 
 The default values of the attributes are stored in the script in the defaults variable. There designations sometimes differ from the names of the attributes because for different use cases different values are stored.
+
+If questions arise or problems occur, please use the discussion platform for this repository.
