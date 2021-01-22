@@ -10,4 +10,4 @@ An automatic display of proportional percentages of the recorded values is not a
 
 The default values of the attributes are stored in the script in the defaults variable. There designations sometimes differ from the names of the attributes because for different use cases different values are stored.
 
-If questions arise or problems occur, please use the discussion platform for this repository.
+If questions arise or problems occur, please use this repository's discussions or raise an issue.
