@@ -10,4 +10,4 @@ _Sankey diagrams emphasize the major transfers or flows within a system. They he
 
 _Sankey diagrams are named after Irish Captain Matthew Henry Phineas Riall Sankey, who used this type of diagram in 1898 in a classic figure […] showing the energy efficiency of a steam engine._
 
-4sg is an XSLT script that converts the data stored in an XML file into a Sankey diagram generated as SVG file. SVG (Scalable Vector Graphics) is a W3C standard for vector graphics supported by all modern browsers. It can be edited with graphic design programs like Inkscape. Adobe Illustrator has difficulty doing this. This is not due to errors in the generated graphic. Illustrator does not correctly and completely master the SVG standard.
+Sankey diagrams are more about what route does data go rather than how it changes over time.
