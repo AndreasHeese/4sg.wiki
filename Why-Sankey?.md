@@ -10,4 +10,4 @@ _Sankey diagrams emphasize the major transfers or flows within a system. They he
 
 _Sankey diagrams are named after Irish Captain Matthew Henry Phineas Riall Sankey, who used this type of diagram in 1898 in a classic figure […] showing the energy efficiency of a steam engine._
 
-Sankey diagrams are more about what route does data go rather than how it changes over time.
+Sankey diagrams are more about what route does data go rather than how it changes over time. In it's field, it can be enlightening about tricky data.
