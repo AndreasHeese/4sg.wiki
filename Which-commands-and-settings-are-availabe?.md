@@ -1,1 +1,1 @@
-A chear sheet ist prepared at [GitHub Pages](https://andreasheese.github.io/4sg/XMLstructure.html).
+A cheat sheet ist prepared at [GitHub Pages](https://andreasheese.github.io/4sg/XMLstructure.html).
