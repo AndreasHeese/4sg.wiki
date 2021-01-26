@@ -9,4 +9,6 @@ Example, not related to 4sg structure:
         <element attribute="data of attribute">data of second element</element>
     </root>
 
+Elements can contain data, other elements or nothing at all. In the latter case, they can be written either `<element></element>` or `<element />` being closed instantly. Attributes are also contained, but they are located inside the opening tag.
+
 The data to be displayed in the generated diagram is delivered in a XML file, and the user is the one to prepare it. The easiest attempt is to adapt an existing example.
