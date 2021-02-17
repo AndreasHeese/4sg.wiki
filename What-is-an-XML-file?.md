@@ -13,4 +13,4 @@ Elements can contain data, other elements or nothing at all. In the latter case,
 
 The data to be displayed in the generated diagram is delivered in a XML file, and the user is the one to prepare it. The easiest attempt is to adapt an existing example.
 
-Once the XML file for your diagram is completed, updating the values is easy. You literally only change the values of the defined flows and everything is adjusted. Displaying next year's figures with a nice graphic becomes a no brainer.
+Once the XML file for your diagram is completed, updating the values is easy. You literally only change the values of the defined flows and everything gets adjusted with generating the SVG file. Displaying next year's figures with a nice graphic becomes a no brainer.
